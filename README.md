@@ -1,6 +1,6 @@
 ### Boris Gor
 
-Electronics Engineer specialising in embedded systems — firmware integration,
+Electronics Engineer specialising in embedded systems: firmware integration,
 hardware/software troubleshooting, and product validation.
 
 Currently completing a Master of Engineering at Auckland University of Technology,
